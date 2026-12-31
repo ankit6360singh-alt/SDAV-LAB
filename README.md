@@ -32,6 +32,6 @@ The "Open in Colab" badge in each notebook opens the original copy there.
 | --- | --- |
 | [OE1.ipynb](OE1.ipynb) | SMS spam detection with naive Bayes |
 | [OE2.ipynb](OE2.ipynb) | Manufacturing quality control |
-| [OE4.ipynb](OE4.ipynb) | Student grades, with a California housing fallback dataset |
+| [OE4.ipynb](OE4.ipynb) | Exploratory analysis and effect size; written for student grades, saved outputs use California housing data |
 | [OE5.ipynb](OE5.ipynb) | Infosys stock prices and returns |
-| [OE6.ipynb](OE6.ipynb) | COVID-19 cases in India |
+| [OE6.ipynb](OE6.ipynb) | COVID-19 case trends for India; saved outputs use randomly generated placeholder data |
